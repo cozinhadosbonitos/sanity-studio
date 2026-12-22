@@ -162,9 +162,11 @@ Enable Visual Editing and Live Mode in your root layout.
 
   onMount(() => enableVisualEditing())
 
-  onMount(() => useLiveMode({
-    studioUrl: PUBLIC_SANITY_STUDIO_URL
-  }))
+  onMount(() =>
+    useLiveMode({
+      studioUrl: PUBLIC_SANITY_STUDIO_URL,
+    })
+  )
 </script>
 
 <slot />
